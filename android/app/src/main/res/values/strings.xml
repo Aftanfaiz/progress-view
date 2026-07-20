@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Progress View</string>
+    <string name="title_activity_main">Progress View</string>
+    <string name="package_name">com.progressview.app</string>
+    <string name="custom_url_scheme">com.progressview.app</string>
+</resources>

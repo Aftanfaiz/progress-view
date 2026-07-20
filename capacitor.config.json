@@ -1,0 +1,9 @@
+{
+  "appId": "com.progressview.app",
+  "appName": "Progress View",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
